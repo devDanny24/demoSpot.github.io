@@ -7,12 +7,16 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#FF6B35',
-        secondary: '#F7931E',
-        accent: '#FFB627',
+        brand: {
+          yellow: '#f4bd12',
+          salmon: '#ef8371',
+          black: '#000000',
+          white: '#ffffff',
+        },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        heading: ['Antonio', 'Impact', 'sans-serif'],
+        body: ['Montserrat', 'system-ui', 'sans-serif'],
       },
     },
   },

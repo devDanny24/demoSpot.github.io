@@ -1,16 +1,21 @@
-import { useState, useEffect } from 'react'
 import Hero from './components/Hero'
 import SocialMedia from './components/SocialMedia'
-import Details from './components/Details'
-import Footer from './components/Footer'
+import Teaser from './components/Teaser'
+import VipSection from './components/VipSection'
+import FoodShowcase from './components/FoodShowcase'
+import Quote from './components/Quote'
+import ComingSoon from './components/ComingSoon'
 
 function App() {
   return (
-    <div className="min-h-screen bg-neutral-50">
+    <div className="min-h-screen">
       <Hero />
       <SocialMedia />
-      <Details />
-      <Footer />
+      <Teaser />
+      <VipSection />
+      <FoodShowcase />
+      <Quote />
+      <ComingSoon />
     </div>
   )
 }
