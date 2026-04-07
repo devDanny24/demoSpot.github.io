@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import Hero from './components/Hero'
 import SocialMedia from './components/SocialMedia'
 import Teaser from './components/Teaser'
@@ -16,6 +17,7 @@ function App() {
       <FoodShowcase />
       <Quote />
       <ComingSoon />
+      <Analytics />
     </div>
   )
 }
